@@ -1,0 +1,9 @@
+services:
+  smartcity:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+    shm_size: 1gb

@@ -1,0 +1,7 @@
+pyspark==4.0.3
+numpy>=1.26,<3
+pandas>=2.2,<3
+streamlit>=1.50,<2
+plotly>=5.24,<7
+pytest>=8,<10
+certifi>=2024.8.30
